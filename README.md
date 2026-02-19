@@ -1,0 +1,2 @@
+# Water-quality-monitoring-system-using-IoT-sensors
+A water quality monitoring system using IoT sensors measures parameters like temperature, turbidity and conductivity in real time. Sensors collect data and send it to a cloud platform through the internet. Users can monitor water conditions remotely using a mobile, enabling quick detection of contamination and supporting effective water management.
